@@ -20,9 +20,9 @@ const openai = new OpenAI({
 // Call the OpenAI API with the parameters you want to use
 async function main() {
   const chatCompletion = await openai.chat.completions.create({
-    model: "gpt-4",
+    model: "gpt-4.1",
     temperature: 0.9,
-    max_tokens: 150,
+    max_tokens: 15000,
     messages: [
       {
         "role": "system",
